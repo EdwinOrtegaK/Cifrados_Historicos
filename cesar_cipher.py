@@ -1,4 +1,4 @@
-def cifrado_cesar(mensaje: str, desplazamiento: int) -> str:
+def cesar_cifrar(mensaje: str, desplazamiento: int) -> str:
     resultado = ""
 
     k = desplazamiento % 26
@@ -18,7 +18,7 @@ def cifrado_cesar(mensaje: str, desplazamiento: int) -> str:
     return resultado
 
 
-def decifrado_cesar(mensaje: str, desplazamiento: int) -> str:
+def cesar_descifrar(mensaje: str, desplazamiento: int) -> str:
     resultado = ""
 
     k = desplazamiento % 26
