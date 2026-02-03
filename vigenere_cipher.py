@@ -59,7 +59,7 @@ def vigenere_descifrar(mensaje: str, clave: str) -> str:
             resultado += caracter
 
     return resultado
-x
+
 def main():
     mensaje = input("Ingrese el mensaje: ")
     clave = input("Ingrese una palabra para la clave: ")
