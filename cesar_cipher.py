@@ -37,11 +37,17 @@ def cesar_descifrar(mensaje: str, desplazamiento: int) -> str:
 
     return resultado
 
-mensaje = input("Ingrese un mensaje a cifrar: ")
-k = int(input("Ingrese un número entero para el desplazamiento: "))
+def main():
+    mensaje = input("Ingrese un mensaje a cifrar: ")
+    k = int(input("Ingrese un número entero para el desplazamiento: "))
 
-cifrado = cifrado_cesar(mensaje, k)
-descifrado = decifrado_cesar(cifrado, k)
+    cifrado = cesar_cifrar(mensaje, k)
+    print("\nMensaje cifrado: ", cifrado)
 
-print("\nMensaje cifrado: ", cifrado)
-print("\nMensaje decifrado: ", descifrado)
+    descifrado = cesar_descifrar(cifrado, k)
+    print("Mensaje descifrado: ", descifrado)
+
+
+if __name__ == "__main__":
+    main()
+
