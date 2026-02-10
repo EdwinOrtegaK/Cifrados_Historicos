@@ -38,14 +38,17 @@ def cesar_descifrar(mensaje: str, desplazamiento: int) -> str:
     return resultado
 
 def main():
-    mensaje = input("Ingrese un mensaje a cifrar: ")
-    k = int(input("Ingrese un número entero para el desplazamiento: "))
+    opcion = input("Ingrese 'c' para cifrar o 'd' para descifrar: ").lower()
 
-    cifrado = cesar_cifrar(mensaje, k)
-    print("\nMensaje cifrado: ", cifrado)
+    mensaje = input("Ingrese el mensaje: ")
+    k = int(input("Ingrese el desplazamiento (k): "))
 
-    descifrado = cesar_descifrar(cifrado, k)
-    print("Mensaje descifrado: ", descifrado)
+    if opcion == 'c':
+        print("\nMensaje cifrado:", cesar_cifrar(mensaje, k))
+    elif opcion == 'd':
+        print("\nMensaje descifrado:", cesar_descifrar(mensaje, k))
+    else:
+        print("Opción inválida.")
 
 
 if __name__ == "__main__":
